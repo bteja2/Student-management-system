@@ -57,3 +57,13 @@ This project was developed to practice PHP, MySQL, database operations, authenti
 ## Author
 
 GitHub: https://github.com/bteja2
+### Database Setup
+
+1. Open phpMyAdmin.
+2. Create or select the `student_db` database.
+3. Go to the Import tab.
+4. Choose `database/student_db.sql`.
+5. Click Import to create the required tables.
+6. Configure `db.php` with your local database credentials.
+
+**Note:** Create an admin account separately before logging in.
