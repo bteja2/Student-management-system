@@ -1,0 +1,59 @@
+# Student Management System
+
+A web-based Student Management System developed using PHP and MySQL. This application helps administrators manage student records through a simple and user-friendly interface.
+
+## Features
+
+- Admin Login and Logout
+- Secure Session-Based Authentication
+- Add New Student Records
+- View All Student Records
+- Edit Student Details
+- Delete Student Records
+- Search Students by Name, Email, or Course
+- Input Validation
+- Duplicate Email Prevention
+- CSRF Protection
+- Prepared Statements for Database Operations
+
+## Technologies Used
+
+- PHP
+- MySQL
+- HTML
+- CSS
+- XAMPP
+- Visual Studio Code
+
+## Project Setup
+
+1. Install XAMPP.
+2. Start Apache and MySQL.
+3. Copy the project folder into the `htdocs` directory.
+4. Create a MySQL database named `student_db`.
+5. Create the required `students` and `admins` tables.
+6. Configure database connection details in `db.php`.
+7. Open the project in your browser:
+
+   `http://localhost/student%20management/`
+
+## Database
+
+Database Name: `student_db`
+
+The students table contains:
+
+- id
+- name
+- email
+- phone
+- course
+- created_at
+
+## Purpose
+
+This project was developed to practice PHP, MySQL, database operations, authentication, and web application development.
+
+## Author
+
+GitHub: https://github.com/bteja2
