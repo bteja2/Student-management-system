@@ -30,7 +30,7 @@ A web-based Student Management System developed using PHP and MySQL. This applic
 1. Install XAMPP.
 2. Start Apache and MySQL.
 3. Copy the project folder into the `htdocs` directory.
-4. Create a MySQL database named `student_db`.
+4. Create a MySQL database named `student_db.sql`.
 5. Create the required `students` and `admins` tables.
 6. Configure database connection details in `db.php`.
 7. Open the project in your browser:
