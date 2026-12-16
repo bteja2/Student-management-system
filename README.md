@@ -20,6 +20,20 @@ This application allows an administrator to securely manage student information 
 - CSRF Protection
 - Dashboard with Total Student Count
 - Recently Added Students Section
+  
+- ## Screenshots
+
+### Admin Login
+![Admin Login](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### View Students
+![View Students](screenshots/view_students.png)
+
+### Add Student
+![Add Student](screenshots/add_student.png)
 
 ## Technologies Used
 
