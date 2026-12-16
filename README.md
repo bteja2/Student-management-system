@@ -27,7 +27,7 @@ This application allows an administrator to securely manage student information 
 ![Admin Login](screenshots/login.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](https://github.com/bteja2/Student-management-system/blob/main/Screenshot%202026-12-16%20204041.png?raw=true)
 
 ### View Students
 ![View Students](screenshots/view_students.png)
