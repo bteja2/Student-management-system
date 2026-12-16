@@ -1,10 +1,7 @@
-
 <?php
 
-$host = "localhost";
-$username = "root";
-$password = "";
-$database = "student_db";
+// Load local database configuration
+require_once "config.local.php";
 
 // Create database connection
 $conn = mysqli_connect(
@@ -18,4 +15,5 @@ $conn = mysqli_connect(
 if (!$conn) {
     die("Database connection failed: " . mysqli_connect_error());
 }
+
 ?>
