@@ -1,94 +1,69 @@
 # Student Management System
 
-A web-based Student Management System developed using PHP and MySQL. This application helps administrators manage student records through a simple and user-friendly interface.
+A web-based Student Management System developed using PHP and MySQL to manage student records efficiently.
+
+## Project Overview
+
+This application allows an administrator to securely manage student information through a simple and user-friendly dashboard.
 
 ## Features
 
 - Admin Login and Logout
-- Secure Session-Based Authentication
+- Session-based Authentication
 - Add New Student Records
-- View All Student Records
-- Edit Student Details
-- Delete Student Records
-- Search Students by Name, Email, or Course
+- View All Students
+- Edit and Delete Student Records
+- Search Students by Name, Email, and Course
 - Input Validation
 - Duplicate Email Prevention
+- Prepared SQL Statements
 - CSRF Protection
-- Prepared Statements for Database Operations
+- Dashboard with Total Student Count
+- Recently Added Students Section
 
 ## Technologies Used
 
 - PHP
 - MySQL
-- HTML
-- CSS
+- HTML5
+- CSS3
 - XAMPP
 - Visual Studio Code
-
-## Project Setup
-
-1. Install XAMPP.
-2. Start Apache and MySQL.
-3. Copy the project folder into the `htdocs` directory.
-4. Create a MySQL database named `student_db.sql`.
-5. Create the required `students` and `admins` tables.
-6. Configure database connection details in `db.php`.
-7. Open the project in your browser:
-
-   `http://localhost/student%20management/`
-
-## Database
-
-Database Name: `student_db`
-
-The students table contains:
-
-- id
-- name
-- email
-- phone
-- course
-- created_at
-
-## Purpose
-
-This project was developed to practice PHP, MySQL, database operations, authentication, and web application development.
-
-## Author
-
-GitHub: https://github.com/bteja2
-### Database Setup
-
-1. Open phpMyAdmin.
-2. Create or select the `student_db` database.
-3. Go to the Import tab.
-4. Choose `database/student_db.sql`.
-5. Click Import to create the required tables.
-6. Configure `db.php` with your local database credentials.
-
-**Note:** Create an admin account separately before logging in.
+- Git and GitHub
 
 ## Installation Steps
 
-1. Install XAMPP on your computer.
-2. Clone or download this repository.
-3. Place the project folder inside the XAMPP `htdocs` directory.
-4. Start Apache and MySQL from the XAMPP Control Panel.
-5. Open phpMyAdmin at `http://localhost/phpmyadmin`.
-6. Create a database named `student_db`.
-7. Select the database and import the `student_db.sql` file from the project folder.
-8. Check the database connection settings in `db.php`.
-9. Open the project in your browser:
+1. Install and start XAMPP.
+2. Start Apache and MySQL.
+3. Clone or download this repository into the `htdocs` folder.
+4. Open phpMyAdmin.
+5. Create the database using the `student_db.sql` file.
+6. Copy `config.local.example.php` to `config.local.php`.
+7. Update the database credentials in `config.local.php`.
+8. Open the project in your browser:
 
    `http://localhost/student%20management/login.php`
 
-   Replace `student%20management` with your actual project folder name if it is different.
+## Database Configuration
 
-## Technologies Used
+The project uses a separate local configuration file to store database connection details.
 
-- PHP
-- MySQL
-- HTML
-- CSS
-- XAMPP
-- phpMyAdmin
+- `db.php` handles the database connection.
+- `config.local.php` stores local database credentials.
+- `config.local.example.php` provides a sample configuration.
+
+Do not upload your actual `config.local.php` file to GitHub.
+
+## Default Admin Account
+
+Create an administrator account using the project's admin setup process. Do not publish real admin passwords in this repository.
+
+## Project Purpose
+
+This project was developed to practice PHP, MySQL database connectivity, CRUD operations, authentication, and basic web application security.
+
+## Author
+
+**Teja**
+
+GitHub: https://github.com/bteja2
